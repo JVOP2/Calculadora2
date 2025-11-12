@@ -1,42 +1,41 @@
-<div class="position-fixed top-50 start-50 translate-middle
-text-bg-secondary rounded-5 p-5" style="width: 70%;">
+<div class="position-fixed top-50 start-50 translate-middle" style="width: 70%;">
   <h1 class="text-center mb-3">Calculadora V2</h1>
   <form>
     <div class="row mb-3">
       <div class="col-sm-6 text-center">
         <label for="inputNumber1" class="form-label">Primeiro número</label>
-        <input type="number" class="form-control" [(ngModel)]="num1" name="num1">
+        <input type="number" class="form-control" style="border: 2px solid black;" [(ngModel)]="num1" name="num1">
       </div>
       <div class="col-sm-6 text-center">
         <label for="inputNumber1" class="form-label">Segundo número</label>
-        <input type="number" class="form-control" [(ngModel)]="num2" name="num2">
+        <input type="number" class="form-control" style="border: 2px solid black;" [(ngModel)]="num2" name="num2">
       </div>
     </div>
     <div class="row mb-3">
       <div class="col-4 d-grid gap-4">
-        <button class="btn btn-primary" (click)="calculate('+')">+</button>
+        <button class="btn btn-primary" style="border: 2px solid black;" (click)="calculate('+')">+</button>
       </div>
       <div class="col-4 d-grid gap-4">
-        <button class="btn btn-primary" (click)="calculate('-')">-</button>
+        <button class="btn btn-primary" style="border: 2px solid black;" (click)="calculate('-')">-</button>
       </div>
       <div class="col-4 d-grid gap-4">
-        <button class="btn btn-primary" (click)="calculate('X')">X</button>
+        <button class="btn btn-primary" style="border: 2px solid black;" (click)="calculate('X')">X</button>
       </div>
     </div>
     <div class="row mb-3">
       <div class="col-4 d-grid gap-4">
-        <button class="btn btn-primary" (click)="calculate('÷')">÷</button>
+        <button class="btn btn-primary" style="border: 2px solid black;" (click)="calculate('÷')">÷</button>
       </div>
       <div class="col-4 d-grid gap-4">
-        <button class="btn btn-primary" (click)="calculate('^')">^</button>
+        <button class="btn btn-primary" style="border: 2px solid black;" (click)="calculate('^')">^</button>
       </div>
       <div class="col-4 d-grid gap-4">
-        <button class="btn btn-primary" (click)="calculate('%')">%</button>
+        <button class="btn btn-primary" style="border: 2px solid black;" (click)="calculate('%')">%</button>
       </div>
     </div>
     <div class="text-center">
       <label for="inputNumber1" class="form-label">Resultado</label>
-      <div class="alert alert-primary" role="alert">{{result}}</div>
+      <div class="alert alert-primary" style="border: 2px solid black;">{{result}}</div>
     </div>
   </form>
 </div>
